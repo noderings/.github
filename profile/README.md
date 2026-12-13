@@ -4,6 +4,24 @@
 
 This organization holds the official SDKs, infrastructure-as-code providers, DNS integrations, the MCP server and the agent skill.
 
+[Website](https://noderings.com) · [Docs](https://docs.noderings.com) · [MCP server](https://noderings.com/mcp) · [Blog](https://noderings.com/blog) · [For providers](https://noderings.com/for-providers)
+
+## Main tools
+
+| Tool | Repository | Get started |
+| --- | --- | --- |
+| MCP server | [mcp](https://github.com/noderings/mcp) | Hosted at `https://mcp.noderings.com/mcp`, see [noderings.com/mcp](https://noderings.com/mcp) |
+| CLI (for providers) | [cli](https://github.com/noderings/cli) | `brew install noderings/tap/nr` |
+| Terraform and OpenTofu | [terraform-provider-noderings](https://github.com/noderings/terraform-provider-noderings) | `source = "noderings/noderings"` |
+| Pulumi | [pulumi-noderings](https://github.com/noderings/pulumi-noderings) | `npm install @noderings/pulumi` or `pip install pulumi-noderings` |
+| Python SDK | [noderings-python](https://github.com/noderings/noderings-python) | `pip install noderings` |
+| JavaScript and TypeScript SDK | [noderings-js](https://github.com/noderings/noderings-js) | `npm install noderings` |
+| Go SDK | [noderings-go](https://github.com/noderings/noderings-go) | `go get github.com/noderings/noderings-go` |
+| Agent skill | [agent-skill](https://github.com/noderings/agent-skill) | `npx skills add noderings/agent-skill` |
+| Deploy on NodeRings badge | [noderings.com/badges](https://noderings.com/badges/deploy-on-noderings.svg) | Link it to `https://noderings.com/deploy/<app>` |
+
+The sections below list every repository by area.
+
 ## SDKs and developer tools
 
 - [noderings-go](https://github.com/noderings/noderings-go): official Go SDK
